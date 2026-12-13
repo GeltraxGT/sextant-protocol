@@ -1,0 +1,364 @@
+{
+  "bearing_sigma_note": "per-scenario; see SPEC",
+  "dt": 1.0,
+  "fix_interval": 10,
+  "gps_sigma_m": 2.0,
+  "policies": [
+    "sextant",
+    "gps_like",
+    "directory",
+    "sextant_sparse"
+  ],
+  "scenarios": {
+    "clear": {
+      "policies": {
+        "directory": {
+          "ellipse_coverage": null,
+          "fix_attempts": 2000,
+          "fix_success_rate": 1.0,
+          "fixes": 2000,
+          "max_error": 0.0,
+          "mean_ellipse_major": 0.0,
+          "p95_error": 0.0,
+          "rms_error": 0.0,
+          "ticks": 2000
+        },
+        "gps_like": {
+          "ellipse_coverage": null,
+          "fix_attempts": 2000,
+          "fix_success_rate": 1.0,
+          "fixes": 2000,
+          "max_error": 9.207349125943438,
+          "mean_ellipse_major": 4.895493661361632,
+          "p95_error": 4.81573765097133,
+          "rms_error": 2.7525619716446275,
+          "ticks": 2000
+        },
+        "sextant": {
+          "ellipse_coverage": 0.965,
+          "fix_attempts": 200,
+          "fix_success_rate": 1.0,
+          "fixes": 200,
+          "max_error": 8.118308287839861,
+          "mean_ellipse_major": 5.540124031530577,
+          "p95_error": 5.584325111644441,
+          "rms_error": 3.1706404256808116,
+          "ticks": 2000
+        },
+        "sextant_sparse": {
+          "ellipse_coverage": 0.98,
+          "fix_attempts": 100,
+          "fix_success_rate": 1.0,
+          "fixes": 100,
+          "max_error": 15.536625258957313,
+          "mean_ellipse_major": 8.894840240549597,
+          "p95_error": 9.068002645639526,
+          "rms_error": 5.063652219148395,
+          "ticks": 2000
+        }
+      }
+    },
+    "collinear": {
+      "policies": {
+        "directory": {
+          "ellipse_coverage": null,
+          "fix_attempts": 2000,
+          "fix_success_rate": 1.0,
+          "fixes": 2000,
+          "max_error": 0.0,
+          "mean_ellipse_major": 0.0,
+          "p95_error": 0.0,
+          "rms_error": 0.0,
+          "ticks": 2000
+        },
+        "gps_like": {
+          "ellipse_coverage": null,
+          "fix_attempts": 2000,
+          "fix_success_rate": 1.0,
+          "fixes": 2000,
+          "max_error": 7.956673909180468,
+          "mean_ellipse_major": 4.895493661361632,
+          "p95_error": 4.9218174028883075,
+          "rms_error": 2.8035855760997417,
+          "ticks": 2000
+        },
+        "sextant": {
+          "ellipse_coverage": 0.955,
+          "fix_attempts": 200,
+          "fix_success_rate": 1.0,
+          "fixes": 200,
+          "max_error": 93.31370141135191,
+          "mean_ellipse_major": 45.67326105851564,
+          "p95_error": 44.69412628390003,
+          "rms_error": 20.547209725433607,
+          "ticks": 2000
+        },
+        "sextant_sparse": {
+          "ellipse_coverage": 0.98,
+          "fix_attempts": 100,
+          "fix_success_rate": 1.0,
+          "fixes": 100,
+          "max_error": 98.28832735837136,
+          "mean_ellipse_major": 64.5685862765369,
+          "p95_error": 55.72914960143495,
+          "rms_error": 28.287075792860094,
+          "ticks": 2000
+        }
+      }
+    },
+    "fast_motion": {
+      "policies": {
+        "directory": {
+          "ellipse_coverage": null,
+          "fix_attempts": 2000,
+          "fix_success_rate": 1.0,
+          "fixes": 2000,
+          "max_error": 0.0,
+          "mean_ellipse_major": 0.0,
+          "p95_error": 0.0,
+          "rms_error": 0.0,
+          "ticks": 2000
+        },
+        "gps_like": {
+          "ellipse_coverage": null,
+          "fix_attempts": 2000,
+          "fix_success_rate": 1.0,
+          "fixes": 2000,
+          "max_error": 8.224325392641965,
+          "mean_ellipse_major": 4.895493661361632,
+          "p95_error": 4.7450936740158385,
+          "rms_error": 2.798703958155075,
+          "ticks": 2000
+        },
+        "sextant": {
+          "ellipse_coverage": 0.94,
+          "fix_attempts": 200,
+          "fix_success_rate": 1.0,
+          "fixes": 200,
+          "max_error": 11.778733903137018,
+          "mean_ellipse_major": 5.556534643240742,
+          "p95_error": 7.448546837945352,
+          "rms_error": 4.207301240274961,
+          "ticks": 2000
+        },
+        "sextant_sparse": {
+          "ellipse_coverage": 0.95,
+          "fix_attempts": 100,
+          "fix_success_rate": 1.0,
+          "fixes": 100,
+          "max_error": 21.67454339199467,
+          "mean_ellipse_major": 9.257200053301053,
+          "p95_error": 13.96064189285046,
+          "rms_error": 7.055837639036652,
+          "ticks": 2000
+        }
+      }
+    },
+    "gps_outage": {
+      "policies": {
+        "directory": {
+          "ellipse_coverage": null,
+          "fix_attempts": 2000,
+          "fix_success_rate": 0.5,
+          "fixes": 1000,
+          "max_error": 385.3070338832141,
+          "mean_ellipse_major": 0.0,
+          "p95_error": 314.1664157361172,
+          "rms_error": 136.33325350003682,
+          "ticks": 2000
+        },
+        "gps_like": {
+          "ellipse_coverage": null,
+          "fix_attempts": 2000,
+          "fix_success_rate": 0.5,
+          "fixes": 1000,
+          "max_error": 32.62516273779282,
+          "mean_ellipse_major": 4.895493661361632,
+          "p95_error": 19.429453298058398,
+          "rms_error": 8.823299885216855,
+          "ticks": 2000
+        },
+        "sextant": {
+          "ellipse_coverage": 0.97,
+          "fix_attempts": 200,
+          "fix_success_rate": 1.0,
+          "fixes": 200,
+          "max_error": 8.780039836632136,
+          "mean_ellipse_major": 5.540328755089913,
+          "p95_error": 5.722742768577496,
+          "rms_error": 3.336853815381176,
+          "ticks": 2000
+        },
+        "sextant_sparse": {
+          "ellipse_coverage": 0.94,
+          "fix_attempts": 100,
+          "fix_success_rate": 1.0,
+          "fixes": 100,
+          "max_error": 14.931625391306314,
+          "mean_ellipse_major": 8.898428910235685,
+          "p95_error": 10.172229114111396,
+          "rms_error": 5.7508485973983365,
+          "ticks": 2000
+        }
+      }
+    },
+    "landmark_loss": {
+      "policies": {
+        "directory": {
+          "ellipse_coverage": null,
+          "fix_attempts": 2000,
+          "fix_success_rate": 1.0,
+          "fixes": 2000,
+          "max_error": 0.0,
+          "mean_ellipse_major": 0.0,
+          "p95_error": 0.0,
+          "rms_error": 0.0,
+          "ticks": 2000
+        },
+        "gps_like": {
+          "ellipse_coverage": null,
+          "fix_attempts": 2000,
+          "fix_success_rate": 1.0,
+          "fixes": 2000,
+          "max_error": 7.434008844951837,
+          "mean_ellipse_major": 4.895493661361632,
+          "p95_error": 4.857651894171856,
+          "rms_error": 2.799445832651118,
+          "ticks": 2000
+        },
+        "sextant": {
+          "ellipse_coverage": 0.9388888888888889,
+          "fix_attempts": 200,
+          "fix_success_rate": 0.9,
+          "fixes": 180,
+          "max_error": 31.773106764274626,
+          "mean_ellipse_major": 11.872301247040943,
+          "p95_error": 17.064863178792436,
+          "rms_error": 7.731439219621934,
+          "ticks": 2000
+        },
+        "sextant_sparse": {
+          "ellipse_coverage": 0.9375,
+          "fix_attempts": 100,
+          "fix_success_rate": 0.8,
+          "fixes": 80,
+          "max_error": 25.662515272121205,
+          "mean_ellipse_major": 12.206633538999881,
+          "p95_error": 15.285197342633005,
+          "rms_error": 7.925534113694563,
+          "ticks": 2000
+        }
+      }
+    },
+    "noisy_bearings": {
+      "policies": {
+        "directory": {
+          "ellipse_coverage": null,
+          "fix_attempts": 2000,
+          "fix_success_rate": 1.0,
+          "fixes": 2000,
+          "max_error": 0.0,
+          "mean_ellipse_major": 0.0,
+          "p95_error": 0.0,
+          "rms_error": 0.0,
+          "ticks": 2000
+        },
+        "gps_like": {
+          "ellipse_coverage": null,
+          "fix_attempts": 2000,
+          "fix_success_rate": 1.0,
+          "fixes": 2000,
+          "max_error": 7.796400772766603,
+          "mean_ellipse_major": 4.895493661361632,
+          "p95_error": 4.874665639976541,
+          "rms_error": 2.861253549010212,
+          "ticks": 2000
+        },
+        "sextant": {
+          "ellipse_coverage": 0.95,
+          "fix_attempts": 200,
+          "fix_success_rate": 1.0,
+          "fixes": 200,
+          "max_error": 41.71950049236379,
+          "mean_ellipse_major": 33.25694847900038,
+          "p95_error": 32.16229514980032,
+          "rms_error": 17.832355482863207,
+          "ticks": 2000
+        },
+        "sextant_sparse": {
+          "ellipse_coverage": 0.92,
+          "fix_attempts": 100,
+          "fix_success_rate": 1.0,
+          "fixes": 100,
+          "max_error": 61.009253908286595,
+          "mean_ellipse_major": 53.818108546008595,
+          "p95_error": 45.548678129327385,
+          "rms_error": 26.32104697708536,
+          "ticks": 2000
+        }
+      }
+    },
+    "sparse_landmarks": {
+      "policies": {
+        "directory": {
+          "ellipse_coverage": null,
+          "fix_attempts": 2000,
+          "fix_success_rate": 1.0,
+          "fixes": 2000,
+          "max_error": 0.0,
+          "mean_ellipse_major": 0.0,
+          "p95_error": 0.0,
+          "rms_error": 0.0,
+          "ticks": 2000
+        },
+        "gps_like": {
+          "ellipse_coverage": null,
+          "fix_attempts": 2000,
+          "fix_success_rate": 1.0,
+          "fixes": 2000,
+          "max_error": 7.967119834740006,
+          "mean_ellipse_major": 4.895493661361632,
+          "p95_error": 4.892470818877056,
+          "rms_error": 2.802001424241348,
+          "ticks": 2000
+        },
+        "sextant": {
+          "ellipse_coverage": 0.96,
+          "fix_attempts": 200,
+          "fix_success_rate": 1.0,
+          "fixes": 200,
+          "max_error": 17.179939032354454,
+          "mean_ellipse_major": 11.77754225271122,
+          "p95_error": 10.098584858044532,
+          "rms_error": 5.785343306994136,
+          "ticks": 2000
+        },
+        "sextant_sparse": {
+          "ellipse_coverage": 0.9032258064516129,
+          "fix_attempts": 100,
+          "fix_success_rate": 0.93,
+          "fixes": 93,
+          "max_error": 167.15232786435467,
+          "mean_ellipse_major": 143.94276591882215,
+          "p95_error": 110.15323357626997,
+          "rms_error": 41.96332311068822,
+          "ticks": 2000
+        }
+      }
+    }
+  },
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "simulation": true,
+  "ticks_per_run": 200
+}
